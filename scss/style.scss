@@ -67,6 +67,14 @@
 }
 
 @media (max-width: 767px) {
+    .navbar {
+        .nav-link {
+            font-size: 12px;
+        }
+        .btn {
+            font-size: 12px;
+        }
+    }
     .hero {
         height: 400px;
     }
