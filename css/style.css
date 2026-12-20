@@ -11926,7 +11926,7 @@ textarea.form-control-lg {
 .hero p {
   max-width: 650px;
   font-size: 20px;
-  font-weight: 400px;
+  font-weight: 400;
   margin: 0 auto;
 }
 
@@ -11939,6 +11939,127 @@ textarea.form-control-lg {
   }
   p {
     font-size: 2px;
+  }
+}
+.hotel-section .travel-card img {
+  height: 300px;
+}
+
+.section-title {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 24px;
+}
+
+.section-description {
+  font-size: 16px;
+  max-width: 400px;
+  color: #333333;
+  margin-bottom: 30px;
+}
+
+.destination-section,
+.hotel-section {
+  margin-top: 50px;
+}
+
+.travel-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 14px;
+}
+.travel-card h5, .travel-card .h5 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+.travel-card p {
+  font-size: 14px;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  color: #333333;
+  margin-bottom: 0;
+}
+
+.app-banner {
+  margin-top: 60px;
+  height: 280px;
+  border-radius: 8px;
+  background-image: url("../images/mobile-app-banner.png");
+  background-size: cover;
+  background-position: center;
+  padding: 0 70px;
+}
+.app-banner .app-content {
+  max-width: 580px;
+  color: white;
+}
+.app-banner .app-content h2, .app-banner .app-content .h2 {
+  font-size: 28px;
+  font-weight: 600;
+  line-height: 1.4;
+  margin-bottom: 30px;
+}
+.app-banner .app-content .btn {
+  font-size: 15px;
+  font-weight: 500;
+  color: white;
+  padding: 12px 18px;
+}
+
+.caution-bar {
+  background-color: #FCEFCA;
+  min-height: 72px;
+  border-radius: 8px;
+  margin-top: 50px;
+  padding: 20px 24px;
+}
+.caution-bar img {
+  width: 32px;
+  flex-shrink: 0;
+}
+.caution-bar p {
+  font-size: 16px;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  color: #333333;
+}
+.caution-bar a {
+  color: #2F80ED;
+  text-decoration: none;
+}
+
+@media (max-width: 767px) {
+  .caution-bar p {
+    font-size: 12px;
+  }
+  .caution-bar img {
+    width: 22px;
+  }
+  .app-banner .app-content h2, .app-banner .app-content .h2 {
+    font-size: 22px;
+  }
+  .app-banner .app-content .btn {
+    font-size: 13px;
+  }
+  .travel-card h5, .travel-card .h5 {
+    font-size: 17px;
+  }
+  .travel-card p {
+    font-size: 12px;
+  }
+  .destination-section,
+  .hotel-section {
+    margin-top: 30px;
+  }
+  .section-title {
+    font-size: 25px;
+    margin-bottom: 10px;
+  }
+  .section-description {
+    font-size: 13px;
   }
 }
 .footer {
@@ -11990,9 +12111,46 @@ textarea.form-control-lg {
 .copyright {
   background-color: #ebebeb;
   padding: 10px 0;
+  padding-right: 40px;
   font-size: 14px;
   font-weight: 400;
   color: #4f4f4f;
+}
+
+@media (max-width: 767px) {
+  .copyright {
+    font-size: 10px;
+  }
+  .footer .footer-heading {
+    margin-bottom: 50px;
+  }
+  .footer .footer-heading h2, .footer .footer-heading .h2 {
+    font-size: 22px;
+  }
+  .footer .footer-heading a {
+    font-size: 12px;
+  }
+  .footer .footer-logo {
+    font-size: 17px;
+  }
+  .footer p {
+    font-size: 12px;
+    font-weight: 400;
+    color: #4f4f4f;
+    max-width: 200px;
+    margin-top: 6px;
+  }
+  .footer h6, .footer .h6 {
+    font-size: 15px;
+  }
+  .footer li {
+    margin-bottom: 6px;
+  }
+  .footer a {
+    font-size: 12px;
+    color: #4f4f4f;
+    text-decoration: none;
+  }
 }
 
 /*# sourceMappingURL=style.css.map */
