@@ -71,7 +71,7 @@
   --bs-dark-border-subtle: #adb5bd;
   --bs-white-rgb: 255, 255, 255;
   --bs-black-rgb: 0, 0, 0;
-  --bs-font-sans-serif: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans", "Liberation Sans", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  --bs-font-sans-serif: "Poppins", sans-serif;
   --bs-font-monospace: SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
   --bs-gradient: linear-gradient(180deg, rgba(255, 255, 255, 0.15), rgba(255, 255, 255, 0));
   --bs-body-font-family: var(--bs-font-sans-serif);
@@ -11875,6 +11875,30 @@ textarea.form-control-lg {
   .d-print-none {
     display: none !important;
   }
+}
+.navbar {
+  padding: 16px 0;
+}
+.navbar .navbar-brand {
+  color: #1B1F2D;
+  font-size: 18px;
+  font-weight: 500;
+}
+.navbar .nav-link {
+  font-size: 15px;
+  color: #333333;
+}
+.navbar .nav-link:hover {
+  color: #2F80ED;
+}
+.navbar .btn {
+  font-size: 14px;
+  border-radius: 6px;
+  padding: 8px 16px;
+}
+.navbar .btn:hover {
+  background: #2F80ED;
+  color: #ffffff;
 }
 
 /*# sourceMappingURL=style.css.map */
