@@ -587,3 +587,32 @@
         text-decoration: none;
     }
 }
+
+
+// ................................. CREATE PASSWORD PAGE .................................
+
+.create-password-section {
+
+    h2 {
+        margin-bottom: 12px;
+    }
+
+    .password-description {
+        font-size: 16px;
+        font-weight: 400;
+        color: #4f4f4f;
+        line-height: 1.4;
+        margin-bottom: 40px;
+    }
+
+    .terms-text {
+        font-size: 14px;
+        color: #4f4f4f;
+        margin-top: 24px;
+
+        a {
+            color: $primary;
+            text-decoration: none;
+        }
+    }
+}

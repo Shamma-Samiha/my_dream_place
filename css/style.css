@@ -12334,4 +12334,24 @@ textarea.form-control-lg {
   text-decoration: none;
 }
 
+.create-password-section h2, .create-password-section .h2 {
+  margin-bottom: 12px;
+}
+.create-password-section .password-description {
+  font-size: 16px;
+  font-weight: 400;
+  color: #4f4f4f;
+  line-height: 1.4;
+  margin-bottom: 40px;
+}
+.create-password-section .terms-text {
+  font-size: 14px;
+  color: #4f4f4f;
+  margin-top: 24px;
+}
+.create-password-section .terms-text a {
+  color: #2F80ED;
+  text-decoration: none;
+}
+
 /*# sourceMappingURL=style.css.map */
