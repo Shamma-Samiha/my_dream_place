@@ -12218,8 +12218,8 @@ textarea.form-control-lg {
   background-size: cover;
   background-position: center;
   position: relative;
+  background-repeat: no-repeat;
   overflow: hidden;
-  background: linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.5) 100%);
 }
 .inspiration-section .sydney {
   background-image: url("../images/get_inspiration/sydney.png");
@@ -12247,6 +12247,91 @@ textarea.form-control-lg {
   font-weight: 400;
   letter-spacing: 0.02em;
   margin-bottom: 0;
+}
+
+@media (max-width: 767px) {
+  .inspiration-section .inspiration-content h5, .inspiration-section .inspiration-content .h5 {
+    font-size: 18px;
+  }
+  .inspiration-section .inspiration-content p {
+    font-size: 14px;
+  }
+}
+.sign-in-section {
+  max-width: 400px;
+  margin: 80px auto;
+}
+.sign-in-section h2, .sign-in-section .h2 {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 40px;
+}
+.sign-in-section .form-label {
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 4px;
+}
+.sign-in-section .form-control {
+  height: 44px;
+  background-color: #f2f2f2;
+  border: none;
+  border-radius: 4px;
+}
+.sign-in-section .password-field button {
+  border: none;
+  background: transparent;
+  padding: 0 12px;
+}
+.sign-in-section .password-field img {
+  width: 20px;
+  height: 20px;
+}
+.sign-in-section .sign-in-options {
+  font-size: 14px;
+}
+.sign-in-section .sign-in-options a {
+  color: #2F80ED;
+  text-decoration: none;
+}
+.sign-in-section .btn {
+  height: 44px;
+  font-size: 15px;
+  font-weight: 500;
+  color: white;
+}
+
+.sign-in-divider {
+  margin: 24px 0;
+  font-size: 14px;
+  color: #4f4f4f;
+}
+.sign-in-divider hr {
+  color: #828282;
+}
+
+.social-buttons img {
+  width: 20px;
+  height: 20px;
+  margin-right: 8px;
+}
+.social-buttons .google-btn {
+  background-color: white;
+  border: 1px solid #e0e0e0;
+  color: #4f4f4f;
+}
+.social-buttons .facebook-btn {
+  background-color: #475993;
+  color: white;
+}
+
+.register-link {
+  margin-top: 60px;
+  font-size: 16px;
+  color: #4f4f4f;
+}
+.register-link a {
+  color: #2F80ED;
+  text-decoration: none;
 }
 
 /*# sourceMappingURL=style.css.map */
