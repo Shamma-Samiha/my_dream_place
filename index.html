@@ -97,12 +97,12 @@
 
         <div class="search-field">
             <img src="images/calendar-icon.svg" alt="Check-in">
-            <input type="date" id="checkin">
+            <input type="text" id="checkin" placeholder="Check in date" onfocus="this.type='date'" onblur="if (!this.value) this.type='text'">
         </div>
 
         <div class="search-field">
             <img src="images/calendar-icon.svg" alt="Checkout">
-            <input type="date" id="checkout">
+            <input type="text" id="checkout" placeholder="Check out date" onfocus="this.type='date'" onblur="if (!this.value) this.type='text'">
         </div>
 
         <div class="search-field">
