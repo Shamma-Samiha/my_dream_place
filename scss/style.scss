@@ -487,6 +487,15 @@
 }
 
 
+.travel-card,
+.inspiration-card {
+    transition: 0.3s;
+
+    &:hover {
+        transform: translateY(-10px);
+    }
+}
+
 
 
 
@@ -587,6 +596,7 @@
         text-decoration: none;
     }
 }
+
 
 
 // ................................. CREATE PASSWORD PAGE .................................

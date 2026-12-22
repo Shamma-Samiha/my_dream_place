@@ -14,3 +14,13 @@ if (searchBtn) {
 
     });
 }
+
+// Download App Button
+
+const downloadBtn = document.getElementById("downloadBtn");
+
+if (downloadBtn) {
+    downloadBtn.addEventListener("click", function() {
+        alert("Mobile app is not available yet!");
+    });
+}

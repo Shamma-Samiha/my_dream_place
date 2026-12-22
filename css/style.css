@@ -12257,6 +12257,15 @@ textarea.form-control-lg {
     font-size: 14px;
   }
 }
+.travel-card,
+.inspiration-card {
+  transition: 0.3s;
+}
+.travel-card:hover,
+.inspiration-card:hover {
+  transform: translateY(-10px);
+}
+
 .sign-in-section {
   max-width: 400px;
   margin: 80px auto;
