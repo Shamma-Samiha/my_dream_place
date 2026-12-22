@@ -11888,6 +11888,10 @@ textarea.form-control-lg {
 }
 .navbar {
   padding: 16px 0;
+  background-color: rgba(255, 255, 255, 0.4);
+  backdrop-filter: blur(5px);
+  top: 0;
+  z-index: 1000;
 }
 .navbar .navbar-brand {
   color: #1B1F2D;
@@ -11909,6 +11913,7 @@ textarea.form-control-lg {
 .navbar .btn:hover {
   background: #2F80ED;
   color: #ffffff;
+  transform: translateY(-3px);
 }
 
 .hero {
