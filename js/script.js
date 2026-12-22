@@ -61,3 +61,77 @@ if (signInForm) {
         
     });
 }
+
+
+// Registration Page
+
+const registerForm = document.getElementById("registerForm");
+
+if (registerForm) {
+    registerForm.addEventListener("submit", function(event) {
+        event.preventDefault();
+
+        const email = document.getElementById("email").value;
+
+        if (email.trim() === "") {
+            alert("Please enter your email address");
+        } 
+        
+        else {
+            window.location.href = "create_password.html";
+        }
+    });
+}
+
+
+
+// Create Password Page
+
+const createPasswordForm = document.getElementById("createPasswordForm");
+
+if (createPasswordForm) {
+    createPasswordForm.addEventListener("submit", function(event) {
+        event.preventDefault();
+
+        const newPassword = document.getElementById("newPassword").value;
+        const confirmPassword = document.getElementById("confirmPassword").value;
+
+        if (newPassword === "" || confirmPassword === "") {
+            alert("Please fill in all the fields");
+        } 
+        
+        else if (newPassword !== confirmPassword) {
+            alert("Passwords do not match");
+        } 
+        
+        else {
+            alert("Validation successful");
+        }
+    });
+}
+
+const newPassword = document.getElementById("newPassword");
+const confirmPassword = document.getElementById("confirmPassword");
+
+const toggleNewPassword = document.getElementById("toggleNewPassword");
+const toggleConfirmPassword = document.getElementById("toggleConfirmPassword");
+
+if (toggleNewPassword) {
+    toggleNewPassword.addEventListener("click", function() {
+        if (newPassword.type === "password") {
+            newPassword.type = "text";
+        } else {
+            newPassword.type = "password";
+        }
+    });
+}
+
+if (toggleConfirmPassword) {
+    toggleConfirmPassword.addEventListener("click", function() {
+        if (confirmPassword.type === "password") {
+            confirmPassword.type = "text";
+        } else {
+            confirmPassword.type = "password";
+        }
+    });
+}
