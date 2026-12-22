@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Search Result</title>
+    <link rel="stylesheet" href="node_modules/@fortawesome/fontawesome-free/css/all.min.css">
     <link rel="stylesheet" href="css/bootstrap.css" />
     <link rel="stylesheet" href="css/style.css">
 </head>
@@ -85,6 +86,284 @@
         <button type="button" class="btn btn-primary search-btn" id="searchBtn">Search</button>
 
     </form>
+
+
+
+    <!-- Search Results Section -->
+
+    <section class="search-results-section">
+        <div class="row g-4">
+
+            <!-- Left Sidebar -->
+            <div class="col-12 col-lg-3">
+
+                <aside class="filter-sidebar">
+
+                    <!-- Filters -->
+
+                    <div class="property-search">
+
+                        <h6>Search by propertty name</h6>
+
+                        <div class="property-input d-flex align-items-center gap-2">
+                            <img src="images/search_page/search-icon.svg" alt="Search">
+                            <input type="text" placeholder="eg.Beach westpalm">
+                        </div>
+
+                    </div>
+
+                    <h6 class="filter-title">Filter by</h6>
+
+                    <!-- Budget per day -->
+
+                    <div class="filter-box">
+
+                        <h6>Your budget per day</h6>
+
+                        <div class="filter-options">
+
+                            <label>
+                                <input type="checkbox" class="form-check-input">
+                                $0 - $200<span>200</span>
+                            </label>
+
+                            <label>
+                                <input type="checkbox" class="form-check-input">
+                                $200 - $500<span>100</span>
+                            </label>
+
+                            <label>
+                                <input type="checkbox" class="form-check-input">
+                                $500 - $1,000<span>15</span>
+                            </label>
+
+                            <label>
+                                <input type="checkbox" class="form-check-input">
+                                $1,000 - $2,000<span>12</span>
+                            </label>
+
+                            <label>
+                                <input type="checkbox" class="form-check-input">
+                                $2,000 - $5,000<span>230</span>
+                            </label>
+
+                            <div class="form-check form-switch d-flex justify-content-between align-items-center mt-3">
+
+                                <label class="form-check-label" for="customBudget">
+                                    Set your own budget
+                                </label>
+
+                                <input class="form-check-innput" type="checkbox" id="customBudget">
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Rating -->
+
+                    <div class="filter-box">
+
+                        <h6>Rating</h6>
+
+                        <div class="filter-options">
+
+                            <p>Show only ratings more than</p>
+
+                            <div class="btn-group rating-buttons w-100">
+
+                                <button type="button" class="btn">1 <i class="fa-solid fa-star"></i></button>
+                                <button type="button" class="btn">2 <i class="fa-solid fa-star"></i></button>
+                                <button type="button" class="btn">3 <i class="fa-solid fa-star"></i></button>
+                                <button type="button" class="btn">4 <i class="fa-solid fa-star"></i></button>
+                                <button type="button" class="btn">5 <i class="fa-solid fa-star"></i></button>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Popular Filters -->
+
+                    <div class="filter-box">
+
+                        <h6>Popular Filters</h6>
+
+                        <div class="filter-options">
+
+                            <label>
+                                <input type="checkbox" class="form-check-input">
+                                Free cancellation<span>200</span>
+                            </label>
+
+                            <label>
+                                <input type="checkbox" class="form-check-input">
+                                Spa<span>100</span>
+                            </label>
+
+                            <label>
+                                <input type="checkbox" class="form-check-input">
+                                Beach front<span>15</span>
+                            </label>
+
+                            <label>
+                                <input type="checkbox" class="form-check-input">
+                                Hot tub/jacuzzi<span>12</span>
+                            </label>
+
+                            <label>
+                                <input type="checkbox" class="form-check-input">
+                                Book without credit card<span>230</span>
+                            </label>
+
+                            <label>
+                                <input type="checkbox" class="form-check-input">
+                                No prepayment<span>12</span>
+                            </label>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Activities part -->
+
+                    <div class="filter-box">
+
+                        <h6>Activities</h6>
+
+                        <div class="filter-options">
+
+                            <label>
+                                <input type="checkbox" class="form-check-input">
+                                Fishing<span>200</span>
+                            </label>
+
+                            <label>
+                                <input type="checkbox" class="form-check-input">
+                                Hiking<span>100</span>
+                            </label>
+
+                            <label>
+                                <input type="checkbox" class="form-check-input">
+                                Beach<span>15</span>
+                            </label>
+
+                            <label>
+                                <input type="checkbox" class="form-check-input">
+                                Cycling<span>12</span>
+                            </label>
+
+                            <label>
+                                <input type="checkbox" class="form-check-input">
+                                Sauna<span>230</span>
+                            </label>
+
+                            <label>
+                                <input type="checkbox" class="form-check-input">
+                                Night lights<span>12</span>
+                            </label>
+
+                        </div>
+
+                    </div>
+
+
+
+
+
+
+
+
+
+
+                </aside>
+
+            </div>
+
+
+
+
+
+            <!-- Right Section -->
+            <div class="col-12 col-lg-9">
+
+                <!-- Hotel Results -->
+
+                <div class="result-header">
+                <h3>Melbourne : 2,582 search results found</h3>
+
+                <div class="d-flex justify-content-between align-items-center flex-wrap gap-3">
+
+                    <!-- Categories -->
+                    <div class="btn-group result-categories">
+
+                        <button type="button" class="btn active">Our top picks</button>
+                        <button type="button" class="btn">Hotel and apartments</button>
+                        <button type="button" class="btn">Residence</button>
+                        <button type="button" class="btn">Resort</button>
+                        <button type="button" class="btn">Shared Space</button>
+
+                    </div>
+
+                    <!-- Sort By -->
+                    <div class="sort-box">
+                        <label for="sort">Sort by</label>
+
+                        <select id="sort">
+                            <option>Recommended</option>
+                            <option>Lowest price</option>
+                            <option>Highest price</option>
+                            <option>Top rated</option>
+                        </select>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+
+
+
+
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
