@@ -558,6 +558,10 @@
         font-weight: 500;
         color: white;
     }
+
+    .btn:hover {
+        transform: translateY(-3px);
+    }
 }
 
 
@@ -620,14 +624,57 @@
         margin-bottom: 40px;
     }
 
-    .terms-text {
-        font-size: 14px;
-        color: #4f4f4f;
-        margin-top: 24px;
+    .btn {
+        height: 44px;
+        font-size: 15px;
+        font-weight: 500;
+        border-radius: 6px;
+        color: white;
+    }
 
-        a {
-            color: $primary;
-            text-decoration: none;
-        }
+    .btn:hover {
+        transform: translateY(-3px);
+    }
+}
+
+//................................ CHECK INBOX PAGE ...................................
+
+.inbox-section {
+    max-width: 400px;
+    margin: 80px auto;
+
+    .inbox-image {
+        width: 280px;
+        height: 250px;
+        border-radius: 20px;
+        object-fit: contain;
+        margin-bottom: 40px;
+    }
+
+    h2 {
+        font-size: 28px;
+        font-weight: 600;
+        margin-bottom: 12px;
+    }
+
+    p {
+        font-size: 16px;
+        font-weight: 400;
+        color: #4f4f4f;
+        letter-spacing: 0.02em;
+        margin-bottom: 40px;
+        overflow-wrap: break-word;
+    }
+
+    .btn {
+        height: 44px;
+        font-size: 15px;
+        font-weight: 500;
+        border-radius: 6px;
+        color: white;
+    }
+
+    .btn:hover {
+        transform: translateY(-3px);
     }
 }

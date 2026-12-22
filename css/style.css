@@ -12313,6 +12313,9 @@ textarea.form-control-lg {
   font-weight: 500;
   color: white;
 }
+.sign-in-section .btn:hover {
+  transform: translateY(-3px);
+}
 
 .sign-in-divider {
   margin: 24px 0;
@@ -12358,14 +12361,50 @@ textarea.form-control-lg {
   line-height: 1.4;
   margin-bottom: 40px;
 }
-.create-password-section .terms-text {
-  font-size: 14px;
-  color: #4f4f4f;
-  margin-top: 24px;
+.create-password-section .btn {
+  height: 44px;
+  font-size: 15px;
+  font-weight: 500;
+  border-radius: 6px;
+  color: white;
 }
-.create-password-section .terms-text a {
-  color: #2F80ED;
-  text-decoration: none;
+.create-password-section .btn:hover {
+  transform: translateY(-3px);
+}
+
+.inbox-section {
+  max-width: 400px;
+  margin: 80px auto;
+}
+.inbox-section .inbox-image {
+  width: 280px;
+  height: 250px;
+  border-radius: 20px;
+  object-fit: contain;
+  margin-bottom: 40px;
+}
+.inbox-section h2, .inbox-section .h2 {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+.inbox-section p {
+  font-size: 16px;
+  font-weight: 400;
+  color: #4f4f4f;
+  letter-spacing: 0.02em;
+  margin-bottom: 40px;
+  overflow-wrap: break-word;
+}
+.inbox-section .btn {
+  height: 44px;
+  font-size: 15px;
+  font-weight: 500;
+  border-radius: 6px;
+  color: white;
+}
+.inbox-section .btn:hover {
+  transform: translateY(-3px);
 }
 
 /*# sourceMappingURL=style.css.map */

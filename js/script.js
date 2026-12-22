@@ -135,3 +135,46 @@ if (toggleConfirmPassword) {
         }
     });
 }
+
+
+
+
+
+
+
+
+// Forgot Password Page
+
+const forgotPasswordForm = document.getElementById("forgotPasswordForm");
+
+if (forgotPasswordForm) {
+    forgotPasswordForm.addEventListener("submit", function(event) {
+        event.preventDefault();
+
+        const email = document.getElementById("email").value;
+
+        if (email.trim() === "") {
+            alert("Please enter your email address");
+        } 
+        else {
+            sessionStorage.setItem("resetEmail", email);
+            window.location.href = "check-inbox.html";
+        }
+    });
+}
+
+
+
+
+
+// Check Inbox Page
+
+const resetEmail = document.getElementById("resetEmail");
+
+if (resetEmail) {
+    const email = sessionStorage.getItem("resetEmail");
+
+    if (email) {
+        resetEmail.textContent = email;
+    }
+}
