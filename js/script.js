@@ -24,3 +24,40 @@ if (downloadBtn) {
         alert("Mobile app is not available yet!");
     });
 }
+
+
+// ........................ SIGN-IN PAGE ......................
+
+const password = document.getElementById("password");
+const togglePassword = document.getElementById("togglePassword");
+
+if (togglePassword && password) {
+    togglePassword.addEventListener("click", function() {
+        if (password.type === "password") {
+            password.type = "text";
+        } else {
+            password.type = "password";
+        }
+    });
+}
+
+// Checking Empty field
+
+const signInForm = document.getElementById("signInForm");
+
+if (signInForm) {
+    signInForm.addEventListener("submit", function(event) {
+        event.preventDefault();
+
+        const email = document.getElementById("email").value;
+
+        if (email.trim() === "" || password.value === "") {
+            alert("Please enter your email and password");
+        }
+
+        else {
+             alert("Sign-in service is not available yet");
+        }
+        
+    });
+}
