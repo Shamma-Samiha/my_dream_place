@@ -12407,4 +12407,21 @@ textarea.form-control-lg {
   transform: translateY(-3px);
 }
 
+.search-header {
+  background: linear-gradient(180deg, #2969BF 0%, #144E9D 100%);
+  padding-bottom: 154px;
+}
+.search-header .navbar {
+  background-color: transparent;
+}
+.search-header .navbar .navbar-brand {
+  color: white;
+}
+.search-header .navbar .nav-link {
+  color: white;
+}
+.search-header .navbar .nav-link:hover {
+  color: #dddddd;
+}
+
 /*# sourceMappingURL=style.css.map */

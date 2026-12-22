@@ -678,3 +678,29 @@
         transform: translateY(-3px);
     }
 }
+
+
+
+
+//.............................. SEARCH RESULT PAGE ........................
+
+.search-header {
+    background: linear-gradient(180deg, #2969BF 0%, #144E9D 100%);
+    padding-bottom: 154px;
+
+    .navbar {
+        background-color: transparent;
+
+        .navbar-brand {
+            color: white;
+        }
+
+        .nav-link {
+            color: white;
+        }
+
+        .nav-link:hover {
+            color: #dddddd;
+        }
+    }
+}

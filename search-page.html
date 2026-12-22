@@ -8,10 +8,12 @@
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+
+<header class="search-header">
     <div class="page-wrapper">
 
         <!-- Nav Bar -->
-        <nav class="navbar navbar-expand-lg navbar-light bg-white">
+        <nav class="navbar navbar-expand-lg navbar-dark">
         <div class="container-fluid">
 
         <!-- Brand Logo -->
@@ -24,7 +26,6 @@
             aria-controls="navbarNav"
             aria-expanded="false"
             aria-label="Toggle navigation">
-8
             <img src="images/hamburger-icon.svg" alt="hamburger icon">
         </button>
 
@@ -52,6 +53,39 @@
         </div>
     </div>
     </nav>
+    </div>
+</header>
+
+<div class="page-wrapper">
+
+    <!-- Search Bar -->
+
+    <form class="search-bar d-flex flex-column flex-lg-row align-items-lg-center gap-2">
+
+        <div class="search-field destination">
+            <img src="images/location-icon.svg" alt="location">
+            <input type="text" placeholder="Where are you going?" id="destination">
+        </div>
+
+        <div class="search-field">
+            <img src="images/calendar-icon.svg" alt="Check-in">
+            <input type="text" id="checkin" placeholder="Check in date" onfocus="this.type='date'" onblur="if (!this.value) this.type='text'">
+        </div>
+
+        <div class="search-field">
+            <img src="images/calendar-icon.svg" alt="Checkout">
+            <input type="text" id="checkout" placeholder="Check out date" onfocus="this.type='date'" onblur="if (!this.value) this.type='text'">
+        </div>
+
+        <div class="search-field">
+            <img src="images/user-square-icon.svg" alt="Guests">
+            <input type="number" placeholder="Guests" id="guests">
+        </div>
+
+        <button type="button" class="btn btn-primary search-btn" id="searchBtn">Search</button>
+
+    </form>
+
 
 
 
