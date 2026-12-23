@@ -12630,6 +12630,15 @@ textarea.form-control-lg {
   padding: 4px 8px;
   border-radius: 6px;
 }
+.hotel-card .hotel-price .offer-restaurant {
+  display: inline-block;
+  background-color: #F2994A;
+  color: white;
+  font-size: 13px;
+  font-weight: 500;
+  padding: 4px 8px;
+  border-radius: 6px;
+}
 .hotel-card .hotel-price .discount {
   display: inline-block;
   background-color: #219653;
