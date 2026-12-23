@@ -12550,4 +12550,17 @@ textarea.form-control-lg {
   color: #333333;
 }
 
+@media (max-width: 767px) {
+  .filter-options p {
+    font-size: 13px;
+  }
+  .filter-options .rating-buttons .btn {
+    font-size: 14px;
+  }
+  .filter-options .rating-buttons .btn i {
+    color: #f2994a;
+    font-size: 12px;
+  }
+}
+
 /*# sourceMappingURL=style.css.map */
