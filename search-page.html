@@ -35,7 +35,7 @@
 
             <ul class="navbar-nav mx-auto gap-lg-3">
                 <li class="nav-item">
-                    <a class="nav-link" href="#">Home</a>
+                    <a class="nav-link" href="index.html">Home</a>
                 </li>
                 <li class="nav-item">
                     <a class="nav-link" href="#">Discover</a>
@@ -95,9 +95,21 @@
         <div class="row g-4">
 
             <!-- Left Sidebar -->
-            <div class="col-12 col-lg-3">
+            <div class="col-12 col-lg-3 filter-column">
 
                 <aside class="filter-sidebar">
+
+                    <!-- Filter icon Activation on mobile -->
+
+                    <div class="mobile-filter-header d-lg-none d-flex justify-content-between align-items-center">
+
+                        <h4>Filters</h4>
+
+                        <button type="button" id="closeFilters">
+                            <i class="fa-solid fa-xmark"></i>
+                        </button>
+
+                    </div>
 
                     <!-- Filters -->
 
@@ -274,8 +286,9 @@
 
 
 
-
-
+                    <button type="button" class="btn btn-primary w-100 d-lg-none" id="applyFilters">
+                        Apply Filter
+                    </button>
 
 
 
@@ -289,12 +302,19 @@
 
 
             <!-- Right Section -->
-            <div class="col-12 col-lg-9">
+            <div class="col-12 col-lg-9 results-column">
 
                 <!-- Hotel Results -->
 
                 <div class="result-header">
-                <h3>Melbourne : 2,582 search results found</h3>
+                    <div class="result-heading d-flex justify-content-between align-items-center mb-2 mb-md-4">
+                        <h3 class="mb-0">Melbourne : 2,582 search results found</h3>
+
+                        <button type="button" class="mobile-filter-btn d-lg-none" id="openFilters">
+                            <i class="fa-solid fa-sliders"></i>
+                        </button>
+
+                    </div>
 
                 <div class="d-flex justify-content-between align-items-center flex-wrap gap-3">
 

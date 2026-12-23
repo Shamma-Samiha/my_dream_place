@@ -178,3 +178,33 @@ if (resetEmail) {
         resetEmail.textContent = email;
     }
 }
+
+
+
+
+
+
+// Mobile Filter
+
+const searchResults = document.querySelector(".search-results-section");
+
+const openFilters = document.getElementById("openFilters");
+const closeFilters = document.getElementById("closeFilters");
+const applyFilters = document.getElementById("applyFilters");
+
+if (searchResults) {
+
+    openFilters.addEventListener("click", function() {
+        searchResults.classList.add("filters-open");
+    });
+
+    closeFilters.addEventListener("click", function() {
+        searchResults.classList.remove("filters-open");
+    });
+
+    applyFilters.addEventListener("click", function() {
+        searchResults.classList.remove("filters-open");
+        openFilters.focus();
+    });
+
+}

@@ -960,7 +960,13 @@
             padding: 10px 18px;
             border-radius: 6px;
             color: white;
+
+            &:hover {
+            transform: translateY(-3px);
         }
+        }
+
+        
     }
 
     .hotel-price {
@@ -1063,12 +1069,133 @@
             .btn {
                 font-size: 12px;
                 padding: 8px;
+
+                &:hover {
+                    transform: translateY(-3px);
+                }
             }
+
+
         }
 
         .hotel-price {
             text-align: left;
             gap: 8px;
+        }
+    }
+}
+
+
+// Mobile er Filter Panel
+
+@media (max-width: 991px) {
+
+    .filter-column {
+        display: none;
+    }
+
+    .search-results-section {
+        margin-top: 35px;
+    }
+
+    .result-heading {
+        gap: 10px;
+
+        h3 {
+            font-size: 18px;
+        }
+    }
+
+    .mobile-filter-btn {
+        width: 40px;
+        height: 40px;
+        background-color: #f2f2f2;
+        border: none;
+        border-radius: 50%;
+        font-size: 18px;
+        flex-shrink: 0;
+    }
+
+    .mobile-filter-header {
+        margin-bottom: 20px;
+
+        h4 {
+            font-size: 20px;
+            font-weight: 600;
+            margin-bottom: 0;
+        }
+
+        button {
+            background: transparent;
+            border: none;
+            font-size: 22px;
+            color: #828282;
+        }
+    }
+
+    .filter-sidebar {
+        .btn-primary {
+            height: 44px;
+            color: white;
+            border-radius: 6px;
+        }
+    }
+
+    .search-results-section.filters-open {
+
+        .filter-column {
+            display: block;
+        }
+
+        .results-column {
+            display: none;
+        }
+    }
+}
+
+// Right top panel mobileview
+
+@media (max-width: 767px) {
+
+    .result-header {
+        margin-bottom: 16px;
+
+        .result-heading h3 {
+            font-size: 16px;
+        }
+
+        .mobile-filter-btn {
+            width: 34px;
+            height: 34px;
+            font-size: 15px;
+        }
+
+        .result-categories {
+            max-width: 100%;
+            overflow-x: auto;
+
+            .btn {
+                font-size: 12px;
+                padding: 7px 10px;
+                white-space: nowrap;
+
+                &:hover {
+                    transform: translateY(-3px);
+                }
+            }
+        }
+
+        .sort-box {
+            width: 150px;
+            padding: 4px 8px;
+
+            label {
+                font-size: 11px;
+            }
+
+            select {
+                font-size: 12px;
+            }
         }
     }
 }
