@@ -11948,9 +11948,6 @@ textarea.form-control-lg {
   h1, .h1 {
     font-size: 10px;
   }
-  p {
-    font-size: 2px;
-  }
 }
 .hotel-section .travel-card img {
   height: 300px;
@@ -12509,6 +12506,7 @@ textarea.form-control-lg {
 }
 .filter-sidebar .rating-buttons .btn:hover {
   background-color: #f2f2f2;
+  transform: translateY(-3px);
 }
 
 .result-header {
@@ -12656,6 +12654,50 @@ textarea.form-control-lg {
   font-size: 14px;
   color: #eb5757;
   font-weight: 500;
+}
+
+.load-more {
+  background: rgba(47, 128, 237, 0.1019607843);
+  color: #2F80ED;
+  font-size: 15px;
+  font-weight: 500;
+  padding: 10px 18px;
+  border-radius: 6px;
+}
+.load-more:hover {
+  background-color: #2F80ED;
+  color: white;
+  transform: translateY(-3px);
+}
+
+@media (max-width: 767px) {
+  .hotel-card {
+    min-width: 65%;
+    flex-direction: column;
+    padding: 10px;
+    gap: 10px;
+  }
+  .hotel-card .hotel-image img {
+    width: 100%;
+    height: 140px;
+  }
+  .hotel-card .hotel-info h5, .hotel-card .hotel-info .h5 {
+    font-size: 15px;
+  }
+  .hotel-card .hotel-info .hotel-rating i {
+    font-size: 12px;
+  }
+  .hotel-card .hotel-info p {
+    font-size: 12px;
+  }
+  .hotel-card .hotel-info .btn {
+    font-size: 12px;
+    padding: 8px;
+  }
+  .hotel-card .hotel-price {
+    text-align: left;
+    gap: 8px;
+  }
 }
 
 /*# sourceMappingURL=style.css.map */
