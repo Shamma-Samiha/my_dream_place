@@ -891,3 +891,120 @@
   
 
 }
+
+
+
+
+// Hotel Cards
+
+.hotel-card {
+    display: flex;
+    gap: 24px;
+    padding: 20px;
+    border: 1px solid #E0E0E0;
+    border-radius: 5px;
+    margin-bottom: 24px;
+
+    .hotel-image {
+        flex-shrink: 0;
+
+        img {
+            width: 285px;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 5px;
+        }
+    }
+
+    .hotel-info {
+        flex: 1;
+
+        h5 {
+            font-size: 20px;
+            font-weight: 500;
+            color: #1a1a1a;
+            margin-bottom: 7px;
+        }
+
+        .hotel-rating {
+            margin-bottom: 17px;
+
+            i {
+                font-size: 20px;
+                color: #f2994a;
+            }
+
+            span {
+                font-size: 14px;
+                font-weight: 400;
+                color: #4f4f4f;
+                margin-left: 12px;
+            }
+        }
+
+        h6 {
+            font-size: 13px;
+            font-weight: 500;
+            color: #4f4f4f;
+            margin-bottom: 4px;
+        }
+
+        p {
+            font-size: 13px;
+            font-weight: 400;
+            color: #4f4f4f;
+            margin-bottom: 18px;
+        }
+
+        .btn {
+            font-size: 15px;
+            font-weight: 500;
+            padding: 10px 18px;
+            border-radius: 6px;
+            color: white;
+        }
+    }
+
+    .hotel-price {
+        text-align: right;
+
+        .offer {
+            display: inline-block;
+            background-color: #eb5757;
+            color: white;
+            font-size: 13px;
+            font-weight: 500;
+            padding: 4px 8px;
+            border-radius: 6px;
+        }
+
+        .discount {
+            display: inline-block;
+            background-color: #219653;
+            color: white;
+            font-size: 12px;
+            padding: 4px 8px;
+            border-radius: 6px;
+            margin-bottom: 6px;
+        }
+
+        p {
+            font-size: 14px;
+            font-weight: 300;
+            color: #4f4f4f;
+            margin-bottom: 6px;
+        }
+
+        h5 {
+            font-size: 20px;
+            font-weight: 500;
+            margin-bottom: 6px;
+        }
+
+        del {
+            font-size: 14px;
+            color: #eb5757;
+            font-weight: 500;
+        }
+    }
+}
