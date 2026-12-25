@@ -1,3 +1,21 @@
+// Hamburger Menu
+
+const menuBtn = document.getElementById("menuBtn");
+const menu = document.getElementById("navbarNav");
+
+if (menuBtn && menu) {
+    menuBtn.addEventListener("click", function() {
+
+        const isOpen = menu.classList.toggle("show");
+
+        menuBtn.setAttribute("aria-expanded", isOpen);
+
+    });
+}
+
+
+
+// Search bar
 const searchBtn = document.getElementById("searchBtn");
 
 if (searchBtn) {
@@ -10,6 +28,8 @@ if (searchBtn) {
 
         if (destination.trim() === "" || checkin === "" || checkout === "" || guests === "") {
             alert("Please fill in all the fields");
+        } else {
+        window.location.href = "search-page.html";
         }
 
     });
